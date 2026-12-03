@@ -2,9 +2,9 @@
 #### Video Demo:  <URL HERE>
 #### Description:
 
-**Markdown-to-HTML Resume Builder** is a Python command-line application built as my final project for CS50’s Introduction to Programming with Python (CS50P). It converts a structured Markdown resume file into a self-contained, print-ready HTML5 document.
+**Markdown-to-HTML Resume Builder** is a Python command-line application built. It converts a structured Markdown resume file into a self-contained, print-ready HTML5 document.
 
-Formatting resumes in traditional word processors often leads to alignment issues, inconsistent spacing, and poor version control. By writing resume content in plain Markdown, users can easily track edits with Git and generate clean HTML resumes from the terminal—ready to preview in any browser or save as a single-page PDF via the browser's print dialog (`Ctrl+P` / `Cmd+P`).
+Formatting resumes in traditional word processors often leads to alignment issues, inconsistent spacing, and poor version control. By writing resume content in plain Markdown, users can easily track edits with Git and generate clean HTML resumes from the terminalâ€”ready to preview in any browser or save as a single-page PDF via the browser's print dialog (`Ctrl+P` / `Cmd+P`).
 
 ---
 
